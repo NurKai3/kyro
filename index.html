@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kyro Launcher and Kyro Client – project information</title>
+<meta name="description" content="Kyro is an independent, unofficial launcher and Fabric client for the Java Edition of the game. In development; no public release yet.">
+<meta name="robots" content="index,follow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="kyro-icon.svg" type="image/svg+xml">
+<style>
+:root{--bg:#0B1019;--surface:#111827;--elevated:#1B2433;--border:#283548;--text:#F1F5F9;--muted:#94A3B8;--primary:#38BDF8;--accent:#67E8F9;--deep:#2563EB;--warn:#F59E0B}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(900px 480px at 78% -10%,rgba(37,99,235,.28),transparent 65%),radial-gradient(700px 420px at 8% 0%,rgba(56,189,248,.14),transparent 60%)}
+a{color:var(--primary);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:920px;margin:0 auto;padding:0 24px}
+header{padding:28px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.22em;font-size:18px}
+.brand img{width:36px;height:36px}
+.status{font-size:13px;color:var(--warn);border:1px solid rgba(245,158,11,.4);background:rgba(245,158,11,.08);padding:5px 12px;border-radius:999px}
+.hero{padding:56px 0 40px}
+h1{font-size:clamp(32px,5.4vw,52px);line-height:1.1;margin:0 0 20px;letter-spacing:-.02em}
+h1 span{background:linear-gradient(90deg,var(--accent),var(--primary) 45%,var(--deep));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:19px;color:#CBD5E1;max-width:62ch;margin:0}
+.notice{margin:36px 0 0;padding:16px 20px;border:1px solid var(--border);border-left:3px solid var(--primary);background:var(--surface);border-radius:10px;font-size:15px}
+.notice strong{letter-spacing:.02em}
+section{padding:36px 0;border-top:1px solid var(--border)}
+h2{font-size:14px;text-transform:uppercase;letter-spacing:.16em;color:var(--primary);margin:0 0 20px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px 22px}
+.card h3{margin:0 0 8px;font-size:17px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+ul.plain{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+ul.plain li{padding-left:26px;position:relative;color:#CBD5E1}
+ul.plain li::before{content:"";position:absolute;left:4px;top:.62em;width:8px;height:8px;background:var(--primary);transform:rotate(45deg);border-radius:1px}
+p{max-width:72ch}
+footer{padding:32px 0 56px;border-top:1px solid var(--border);color:var(--muted);font-size:13.5px}
+footer p{margin:0 0 10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand"><img src="kyro-icon.svg" alt="" width="36" height="36"><span>KYRO</span></div>
+  <div class="status">In development · no public release yet</div>
+</header>
+
+<main>
+<div class="hero">
+  <h1>An independent launcher and client, <span>built to play fair.</span></h1>
+  <p class="lead">Kyro is a desktop launcher and a Fabric-based client mod for the Java Edition of the game. It focuses on a clean HUD, quality-of-life features and a trustworthy installation – and it only starts the game for players who own it and sign in with their own Microsoft account.</p>
+  <p class="notice"><strong>NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</strong><br>Kyro is an unofficial, independent project.</p>
+</div>
+
+<section aria-labelledby="h-what">
+  <h2 id="h-what">What Kyro consists of</h2>
+  <div class="grid">
+    <div class="card"><h3>Kyro Launcher</h3><p>Desktop application for Windows, Linux and macOS. Signs the player in, verifies game ownership, installs and repairs the game from the official sources and starts it.</p></div>
+    <div class="card"><h3>Kyro Client</h3><p>A Fabric mod that adds configurable HUD displays, a HUD editor and local profiles. It only reads the local player's own state.</p></div>
+  </div>
+</section>
+
+<section aria-labelledby="h-auth">
+  <h2 id="h-auth">Sign-in and game ownership</h2>
+  <ul class="plain">
+    <li>Sign-in uses only the official Microsoft identity platform in the system browser (authorization code with PKCE; device code as a fallback), followed by Xbox Live and the official game services.</li>
+    <li>Game ownership is verified on every sign-in. Without a valid entitlement and profile, the launcher does not create a session and does not start the game.</li>
+    <li>There is no offline, cracked or alternative authentication mode, and no way to bypass ownership or licence checks.</li>
+    <li>The launcher never sees or stores Microsoft passwords. It is a public client and contains no client secret.</li>
+    <li>Game files are downloaded only from the official sources and verified by size and hash. Kyro does not redistribute the game.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="h-fair">
+  <h2 id="h-fair">Fair play</h2>
+  <ul class="plain">
+    <li>No cheats, no X-ray, no automated combat or movement, no generated input.</li>
+    <li>No packet manipulation; Kyro sends no packets of its own and does not alter game traffic.</li>
+    <li>No pay-to-win features.</li>
+    <li>No invasive monitoring of players.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="h-status">
+  <h2 id="h-status">Project status</h2>
+  <p>Kyro is in pre-release development. There is no public download and no release date. The launcher core, the desktop shell and the client foundation exist and are tested internally; the first sign-in with a real account depends on the approval of our application ID for the game services API.</p>
+</section>
+
+<section aria-labelledby="h-contact">
+  <h2 id="h-contact">Contact</h2>
+  <p>Questions about the project, including from Mojang or Microsoft: please open an issue at <a href="https://github.com/NurKai3/kyro/issues">github.com/NurKai3/kyro/issues</a>. Security-relevant reports should not include sensitive details in a public issue; ask for a private channel first.</p>
+</section>
+
+<section aria-labelledby="h-de" lang="de">
+  <h2 id="h-de">Kurzfassung auf Deutsch</h2>
+  <p>Kyro ist ein unabhängiger, inoffizieller Launcher samt Fabric-Client für die Java Edition. Die Anmeldung läuft ausschließlich über den offiziellen Microsoft-Login, der Spielbesitz wird bei jeder Anmeldung geprüft, und es gibt keinen Offline- oder Cracked-Modus. Der Client enthält keine Cheats. Das Projekt ist in Entwicklung; es gibt noch keine öffentliche Version.</p>
+</section>
+</main>
+
+<footer>
+  <p>Minecraft is a trademark of Mojang Synergies AB / Microsoft. Kyro is not affiliated with, endorsed by or approved by Mojang or Microsoft.</p>
+  <p>This page uses no cookies, no tracking and loads no third-party resources.</p>
+</footer>
+</div>
+</body>
+</html>
